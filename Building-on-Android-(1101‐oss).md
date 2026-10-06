@@ -1,6 +1,7 @@
 # Building DisasterServer 1101-oss on Android
 
 This guide explains how to compile **DisasterServer (1101-oss)** on Android using **Termux**.
+
 (made by [@FakerNull0](https://github.com/FakerNull0))
 
 ## Requirements

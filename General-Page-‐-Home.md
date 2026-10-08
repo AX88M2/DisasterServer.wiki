@@ -2,12 +2,9 @@
 (wiki made by [@FakerNull0](https://github.com/FakerNull0))
 
 ## Credits
-MilesGlitch - Creator, Coder
-
-FakerNull0 - Help with code
-
-Danik_Fr - Server icon for 1101-oss
-
+- **MilesGlitch** - Creator, Coder
+- **FakerNull0** - Help with code
+- **Danik_Fr** - Server icon for 1101-oss
 
 
 You can see here:

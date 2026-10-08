@@ -3,7 +3,9 @@
 
 ## Credits
 MilesGlitch - Creator, Coder
+
 FakerNull0 - Help with code
+
 Danik_Fr - Server icon for 1101-oss
 
 You can see here:

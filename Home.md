@@ -4,7 +4,7 @@
 ## Credits
 - **MilesGlitch** - Creator, Coder
 - **FakerNull0** - Help with code
-- **Danik_Fr** - Server icon for 1101-oss
+- **Danik_Fr** - Server icon
 
 
 You can see here:
